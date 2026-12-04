@@ -36,6 +36,8 @@ online-markdown-editor/
 
 ## Apache 部署
 
+> 更完整的部署指南（含 Nginx、GitHub Pages、Docker、HTTPS 证书、PWA 验证与故障排查）请见 **[DEPLOY.md](DEPLOY.md)**。
+
 ### 1. 上传文件
 
 将本项目目录内容上传到 Apache 的站点根目录（或任意子目录），例如：
